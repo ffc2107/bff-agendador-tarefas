@@ -5,7 +5,7 @@ import com.fabio.bffagendadortarefas.business.TarefasService;
 import com.fabio.bffagendadortarefas.business.dto.in.TarefasDTORequest;
 import com.fabio.bffagendadortarefas.business.dto.out.TarefasDTOResponse;
 import com.fabio.bffagendadortarefas.business.enums.StatusNotificacaoEnum;
-import com.fabio.bffagendadortarefas.infrastructure.client.security.SecurityConfig;
+import com.fabio.bffagendadortarefas.infrastructure.security.SecurityConfig;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
 import io.swagger.v3.oas.annotations.security.SecurityRequirement;
